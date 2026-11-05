@@ -1,0 +1,36 @@
+name = "[A3UE] Blank Extender Template"
+author = "Antistasi Ultimate Dev Team"
+prefix = "a3ue_steamsupportteam"
+mainprefix = "z"
+
+[files]
+include = [
+    "a3ue_steamsupportteam.paa",
+    "LICENSE",
+    "README.md",
+    "mod.cpp"
+]
+
+[preprocessor]
+runtime_macros = true
+
+[hemtt.launch.default]
+workshop = [
+    "450814997", # CBA_A3
+    #"3020755032", # Antistasi Ultimate
+    "dev:@A3U", # local AU build
+    "3786054185", # Steam Support Team
+    "3473383676", # JCA - Infantry Equipment
+    "2935677665", # 2035 Modern Equipment Replacement - Helmet
+    "3333302397" # JCA - Infantry Arsenal
+]
+
+[hemtt.launch.debugging]
+extends = "default"
+workshop = [
+    "1779063631", # ZEN
+    "3499977893", # Advanced Developer Tools
+]
+
+[version]
+git_hash = 0

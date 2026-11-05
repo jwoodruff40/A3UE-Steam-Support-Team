@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="A3UE_STEAMSUPPORTTEAM">
+    <Package name="Faction">
+        <Key ID="STR_A3UE_STEAMSUPPORTTEAM_Faction_NameShort">
+            <English>A3UE_STEAMSUPPORTTEAM</English>
+        </Key>
+        <Key ID="STR_A3UE_STEAMSUPPORTTEAM_Faction_SST">
+            <Original>Steam Support Team</Original>
+        </Key>
+        <Key ID="STR_A3UE_STEAMSUPPORTTEAM_Faction_SST_Description">
+            <Original>Gaben's PMC Army</Original>
+        </Key>
+    </Package>
+</Project>

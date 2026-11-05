@@ -1,0 +1,14 @@
+name = "[A3UE] Steam Support Team";
+picture = "a3ue_steamsupportteam.paa";
+actionName = "Website";
+action = "https://github.com/jwoodruff40/a3ue-steam-support-team";
+description = "[A3UE] Steam Support Team v1.0.0";
+logo = "a3ue_steamsupportteam.paa";
+logoOver = "a3ue_steamsupportteam.paa";
+tooltip = "[A3UE] Steam Support Team";
+tooltipOwned = "[A3UE] Steam Support Team Owned";
+overview = "It's a template for the Steam Support Team.";
+author = "creepncrunch";
+overviewPicture = "a3ue_steamsupportteam.paa";
+overviewText = "[A3UE] Steam Support Team";
+overviewFootnote = "<br /><br /><t color='#999999'>This content is under Arma Public License Share Alike (APL-SA) License.<br />Press <t /><t color='#19d3ff'>Left Shift + P<t /><t color='#999999'> to open the store page for more information.<t />";
